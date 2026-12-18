@@ -1,6 +1,6 @@
 # Bases de Datos No Relacionales (NoSQL)
 
-Repositorio de investigación técnica y documentación visual sobre los **36 conceptos fundamentales** de las bases de datos NoSQL, su arquitectura, modelado, escalabilidad, consistencia y casos de uso en entornos modernos.
+Repositorio de investigación técnica y documentación visual sobre los **16 conceptos fundamentales** de las bases de datos NoSQL, su arquitectura, modelado, escalabilidad, consistencia y casos de uso en entornos modernos.
 
 ## Estructura del Repositorio
 
