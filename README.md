@@ -12,4 +12,20 @@ Bases-de-Datos-No-Relacionales/
     ├── 02_sql_vs_nosql.png
     ├── 03_modelado_datos_nosql.png
     ├── 04_sharding_particionamiento.png
-    └── ... (imágenes de cada concepto)
+    ├── 05_consistencia_eventual_vs_fuerte.jpeg
+    ├── 06_replicacion_datos_nosql.jpeg
+    ├── 07_teorema_cap.jpeg
+    ├── 08_mongodb_arquitectura.jpeg
+    ├── 09_cassandra_arquitectura.jpeg
+    ├── 10_neo4j_grafos.jpeg
+    ├── 11_redis_clave_valor.jpeg
+    ├── 12_apache_hbase.jpeg
+    ├── 13_indexacion_nosql.jpeg
+    ├── 14_control_concurrencia.jpeg
+    ├── 15_backup_recuperacion_nosql.jpeg
+    ├── 16_escalabilidad_horizontal_vs_vertical.jpeg
+    ├── 17_modelos_consistencia.jpeg
+    ├── 18_mapreduce_nosql.jpeg
+    ├── 19_acid_vs_base.jpeg
+    └── 20_nosql_microservicios.jpeg
+```
